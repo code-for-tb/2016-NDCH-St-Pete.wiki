@@ -29,6 +29,7 @@ But you don’t have to be a coder or “techie” to participate.  While we def
 **What will folks work  on at the event?**
 
 There are three great local projects:
+
 _**Support Our Schools**_
 A project of the St. Petersburg office of Education and Community Engagement
 We’ll be working to build a digital platform that provides an easily accessible mode of communication to inform the public about the critical social services relating to successful educational outcomes in the City of St. Petersburg.  The project has the  secondary goal of connecting providers and resources with the segment of the population with the greatest need.  Parents and students would be able to use this tool to find resources related to mentoring, tutoring, mental health counseling, and medical care.  Conversely, mentors, tutors, and other service providers should be able to use this tool to volunteer their services.  
@@ -61,4 +62,5 @@ St. Pete's National Day of Civic Hacking is made possible by the generous suppor
 •	Eureka! Factory
 
 **About Code for Tampa Bay Brigade**
+
 St. Pete National Day of Civic Hacking is co-hosted by Code for Tampa Bay Brigade,  part of an international network of people committed to using their voices, mind and hands, in collaboration with local governments, to make their better. Code for Tampa Bay Brigade helps build participatory power by holding regular civic hack nights and events, advocating for open data, and deploying apps. Brigades celebrate and share their successes with the Brigade network to further the global civic innovation movement.  Code for Tampa Bay Brigade  abides by Code for America's Code of Conduct guiding all  Code for America network activities, events, and digital forums  to create safe and respectful environments for all participants. Learn more at CodeforTampaBay.org 
