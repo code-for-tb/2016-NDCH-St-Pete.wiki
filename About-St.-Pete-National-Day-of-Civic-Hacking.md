@@ -1,10 +1,13 @@
 
-	St. Pete National Day of Civic Hacking
-	June 4, 2016 8am to 8pm
-	The Iron Yard - 260 1st Ave S Suite 300. St. Petersburg, FL
-	Learn more at codefortampabay.org/pages/NDCHStPete
-	Register to attend: StPeteHack4Change2016.Eventbrite.com
-	Cost: Free 
+
+* St. Pete National Day of Civic Hacking
+* June 4, 2016 8am to 8pm
+* The Iron Yard - 260 1st Ave S Suite 300. St. Petersburg, FL
+* Learn more at codefortampabay.org/pages/NDCHStPete
+* Register to attend: StPeteHack4Change2016.Eventbrite.com
+* Cost: Free 
+
+
 **What is National Day of Civic Hacking (NDCH)?**
 
 National Day of Civic Hacking occurs June 4, 2016, in cities across the nation.  The event will bring together citizens, software developers, and entrepreneurs from all over the nation to collaboratively create, build, and invent new solutions using publicly-released data, code and technology to solve challenges relevant to our neighborhoods, our cities, our states and our country. National Day of Civic Hacking will provide citizens an opportunity to do what is most quintessentially American: roll up our sleeves, get involved and work together to improve our society.
