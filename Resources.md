@@ -1,4 +1,6 @@
-* [US Census Bureau Github page](https://github.com/uscensusbureau)
-* [Open States API](http://sunlightlabs.github.io/openstates-api/)
-* [St. Pete OpenGov](http://www.stpete.org/city_initiatives/opengov/index.php)
-* [Pinellis County Open Data Portal](http://opendata.pinellas-egis.opendata.arcgis.com/)
+* [US Census Bureau Github page](https://github.com/uscensusbureau) - Just what it says!
+* [Open States API](http://sunlightlabs.github.io/openstates-api/) - Open States provides a JSON API for accessing state legislative information.
+* [St. Pete OpenGov](http://www.stpete.org/city_initiatives/opengov/index.php) - City of St. Petersburg interactive reporting tool that allows citizens to explore budget and other financial data online in various graphical formats selected by the user.
+* [Pinellas County Open Data Portal](http://opendata.pinellas-egis.opendata.arcgis.com/) - This site provides access to Pinellas County's publicly available GIS data. Use the search bar at the top or the data category buttons to browse the data collection. Data can be previewed in the map and downloaded as a spreadsheet, shapefile, KML or linked via API.
+* [How to Map with UMap Video Recording] (https://youtu.be/l7BLwz9ioGA)
+* [How to Make a Map] (https://docs.google.com/document/d/1hcxLZowxaXpE8FFcrflB8NEeB2XPKDwATdOR0k7QIn8/edit#heading=h.pnzzvfuurl6j) - instructions for using UMap Open Street Maps tool
