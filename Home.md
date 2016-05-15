@@ -45,22 +45,22 @@ And a number of Code for America challenges including improving the efficiency o
 ### How will the day be structured?
 
 Here’s the general schedule:
-•	8am - Doors open for coffee, networking & light breakfast snacks
-•	8:30am – Intros and Housekeeping – opening words
-•	9am to 6pm – Hacking
-•	12:30pm – Lunch & guest speaker
-•	~ 3pm – Break, light snacks (also availble throughout the day)
-•	6pm – Prepare presentations
-•	6:30pm – Team Projects Showcase!
-•	7:30pm -  Awards, light foods and celebration!
+* 8am - Doors open for coffee, networking & light breakfast snacks
+* 8:30am – Intros and Housekeeping – opening words
+* 9am to 6pm – Hacking
+* 12:30pm – Lunch & guest speaker
+* ~ 3pm – Break, light snacks (also availble throughout the day)
+* 6pm – Prepare presentations
+* 6:30pm – Team Projects Showcase!
+* 7:30pm -  Awards, light foods and celebration!
 
 ### Other useful information
 
 St. Pete's National Day of Civic Hacking is made possible by the generous support of these fine organizations:
-•	St. Petersburg Greenhouse
-•	The Iron Yard Tampa  Bay
-•	Eureka! Factory
+* St. Petersburg Greenhouse
+* The Iron Yard Tampa  Bay
+* Eureka! Factory
 
 ### About Code for Tampa Bay Brigade
 
-St. Pete National Day of Civic Hacking is co-hosted by Code for Tampa Bay Brigade,  part of an international network of people committed to using their voices, mind and hands, in collaboration with local governments, to make their better. Code for Tampa Bay Brigade helps build participatory power by holding regular civic hack nights and events, advocating for open data, and deploying apps. Brigades celebrate and share their successes with the Brigade network to further the global civic innovation movement.  Code for Tampa Bay Brigade  abides by Code for America's Code of Conduct guiding all  Code for America network activities, events, and digital forums  to create safe and respectful environments for all participants. Learn more at CodeforTampaBay.org 
+St. Pete National Day of Civic Hacking is co-hosted by Code for Tampa Bay Brigade,  part of an international network of people committed to using their voices, mind and hands, in collaboration with local governments, to make their better. Code for Tampa Bay Brigade helps build participatory power by holding regular civic hack nights and events, advocating for open data, and deploying apps. Brigades celebrate and share their successes with the Brigade network to further the global civic innovation movement.  Code for Tampa Bay Brigade  abides by Code for America's Code of Conduct guiding all  Code for America network activities, events, and digital forums  to create safe and respectful environments for all participants. Learn more at [CodeforTampaBay.org](http://www.CodeforTampaBay.org) 
