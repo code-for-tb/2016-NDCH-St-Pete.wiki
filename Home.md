@@ -8,17 +8,17 @@
 * Cost: Free 
 
 
-**What is National Day of Civic Hacking (NDCH)?**
+### What is National Day of Civic Hacking (NDCH)?
 
 National Day of Civic Hacking occurs June 4, 2016, in cities across the nation.  The event will bring together citizens, software developers, and entrepreneurs from all over the nation to collaboratively create, build, and invent new solutions using publicly-released data, code and technology to solve challenges relevant to our neighborhoods, our cities, our states and our country. National Day of Civic Hacking will provide citizens an opportunity to do what is most quintessentially American: roll up our sleeves, get involved and work together to improve our society.
 
 The event will leverage the expertise and entrepreneurial spirit of those outside federal, state and local government to drive meaningful, technology-based solutions for federal, state and local government. It demonstrates what's possible when we all work together to strengthen our society and our lives. YOU can make a difference no matter where you live.
 
-**Why is NDCH important to St. Petersburg?**
+### Why is NDCH important to St. Petersburg?
 
 The first ever St. Pete National Day of Civic Hacking event,  hosted at the beautiful  Iron Yard facility in downtown St. Petersburg, FL, will provide opportunities for  citizens interested in improving government and community services and resources,   to develop solutions for a variety of civic challenges and needs in St. Petersburg and Pinellas County.  Co-hosted by   Code for Tampa Bay Brigade, a local chapter of the national nonprofit, Code for America,   The Iron Yard St. Petersburg-Tampa and St. Petersburg Greenhouse , the event aims to show what volunteers with a commitment to civic engagement can accomplish in our cities and how we work together to improve our communities for everyone.
 
-**How does it work? Do I have to be a coder or a technophile to participate? Isn’t “hacking” a bad thing?**
+### How does it work? Do I have to be a coder or a technophile to participate? Isn’t “hacking” a bad thing?
 
 The idea of National Day of Civic Hacking is to come up with some solid real time solutions to community needs and challenges, either local challenges like we’ll be working with, Code for America Challenges, or others participants may be interested in exploring or developing.    
 
@@ -26,7 +26,7 @@ Hacking is sometimes a bad thing, but “Civic Hacking” puts hacking back in i
 
 But you don’t have to be a coder or “techie” to participate.  While we definitely want coders, developers and designers involved because those are the skills needed to create applications, dashboards and tools, they can’t do their work without interested citizens with ideas,  artists who can design graphics and loyouts, front end designers, writers and storytellers.  The issues we’re looking at are often whole brain problems in need of whole brain solutions, and we need everyone at the table.  To participate, register at [StPeteHackforChange2016.eventbrite.com](http://StPeteHackforChange2016.eventbrite.com) . This event, like all Code for Tampa Bay Brigade programs and meet ups , abides by the [Code for America Code of Conduct](https://github.com/codeforamerica/codeofconduct)
 
-**What will folks work  on at the event?**
+### What will folks work  on at the event?
 
 There are three great local projects:
 
@@ -42,7 +42,7 @@ The challenge here is to create an application that allows users to search by zi
 
 And a number of Code for America challenges including improving the efficiency of  Applying for Food Stamps , Applying for Affordable Housing,   Applying for a Business License,  and Data Visualization for Obama Administration Promise Zones
 
-**How will the day be structured?**
+### How will the day be structured?
 
 Here’s the general schedule:
 •	8am - Doors open for coffee, networking & light breakfast snacks
@@ -54,13 +54,13 @@ Here’s the general schedule:
 •	6:30pm – Team Projects Showcase!
 •	7:30pm -  Awards, light foods and celebration!
 
-**Other useful information**
+### Other useful information
 
 St. Pete's National Day of Civic Hacking is made possible by the generous support of these fine organizations:
 •	St. Petersburg Greenhouse
 •	The Iron Yard Tampa  Bay
 •	Eureka! Factory
 
-**About Code for Tampa Bay Brigade**
+### About Code for Tampa Bay Brigade
 
 St. Pete National Day of Civic Hacking is co-hosted by Code for Tampa Bay Brigade,  part of an international network of people committed to using their voices, mind and hands, in collaboration with local governments, to make their better. Code for Tampa Bay Brigade helps build participatory power by holding regular civic hack nights and events, advocating for open data, and deploying apps. Brigades celebrate and share their successes with the Brigade network to further the global civic innovation movement.  Code for Tampa Bay Brigade  abides by Code for America's Code of Conduct guiding all  Code for America network activities, events, and digital forums  to create safe and respectful environments for all participants. Learn more at CodeforTampaBay.org 
