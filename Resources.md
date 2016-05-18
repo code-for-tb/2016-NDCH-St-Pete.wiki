@@ -1,3 +1,5 @@
+Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/qvmM2Ylhfg4vbhZp2). Thanks!
+
 APIs/Data Resources
 
 * [US Census Bureau Github page](https://github.com/uscensusbureau) - Just what it says!
