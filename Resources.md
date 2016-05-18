@@ -1,4 +1,4 @@
-Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/qvmM2Ylhfg4vbhZp2). {Sign up today} (https://www.eventbrite.com/e/st-pete-national-day-of-civic-hacking-tickets-24695758679) to help Hack for Change  in St. Petersburg!  Thanks!
+Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/qvmM2Ylhfg4vbhZp2). [Sign up today] (https://www.eventbrite.com/e/st-pete-national-day-of-civic-hacking-tickets-24695758679) to help Hack for Change  in St. Petersburg!  Thanks!
 
 APIs/Data Resources
 
