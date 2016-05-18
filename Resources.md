@@ -15,5 +15,5 @@ Useful Links
 * [Pinellas County Food Pantries directory] (http://www.needhelppayingbills.com/html/pinellas_county_food_pantries.html)
 * [RCS Pinellas] (http://www.rcspinellas.org/) - A collaborative of local congregations providing services for those in need, from shelter to food
 * [Food Pantries Directory] (http://www.foodpantries.org/ci/fl-st_petersburg)
-* [Suntopia] http://www.suntopia.org/) - Extensive directories of social service programs for individuals and families in need, searchable by zip code & providing the option for families in need to create their own pages with support requests
+* [Suntopia] (http://www.suntopia.org/) - Extensive directories of social service programs for individuals and families in need, searchable by zip code & providing the option for families in need to create their own pages with support requests
 * [St. Petersburg Free Clinic] (http://stpetersburgfreeclinic.org/projects/food-bank/ ) - Food Bank and other resources information
