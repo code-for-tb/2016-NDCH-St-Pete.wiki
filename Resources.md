@@ -4,12 +4,19 @@ APIs/Data Resources
 * [Open States API](http://sunlightlabs.github.io/openstates-api/) - Open States provides a JSON API for accessing state legislative information.
 * [St. Pete OpenGov](http://www.stpete.org/city_initiatives/opengov/index.php) - City of St. Petersburg interactive reporting tool that allows citizens to explore budget and other financial data online in various graphical formats selected by the user.
 * [Pinellas County Open Data Portal](http://opendata.pinellas-egis.opendata.arcgis.com/) - This site provides access to Pinellas County's publicly available GIS data. Use the search bar at the top or the data category buttons to browse the data collection. Data can be previewed in the map and downloaded as a spreadsheet, shapefile, KML or linked via API.
+* [ArcGIS Open Data portal] (http://www25.swfwmd.state.fl.us/arcgiswmis/rest/services/OpenData)
+* [Florida Public Datasets -Civic Dashboards] (http://catalog.opendata.city/organization/florida) -includes datasets for People, Safety, Education, Housing and Economic Indicators
+* [ArcGIS Open Data Portal] (http://opendata.arcgis.com/) - searchable database of open data across multiple categories and communities; dependent on communities sharing data, but possible data gems may be uncovered
+* [My District Builder] (https://mydistrictbuilder.wordpress.com/opendata/) - Florida House of Representatives Redistricting Committee tools and datasets
+* [CSV Universal Data Exchange for Geospatial Data (CUDE)] (http://www.opengeocode.org/cude1.2/) - This open big data project includes datasets for HUD, NOAA, U.S.Education, U.S. Census and more
+* [Open Data Network - Florida] (http://www.opendatanetwork.com/region/0400000US12/Florida/population/population/2013?) - Data on Population, Education, Jobs, Economy, Health
+* [Florida Open Government] (http://floridaopengov.org/) - payroll and vending data
 
 How Tos
 * [How to Map with UMap Video Recording] (https://youtu.be/l7BLwz9ioGA)
 * [How to Make a Map] (https://docs.google.com/document/d/1hcxLZowxaXpE8FFcrflB8NEeB2XPKDwATdOR0k7QIn8/edit#heading=h.pnzzvfuurl6j) - instructions for using UMap Open Street Maps tool
 
-Useful Links
+Useful Websites
 
 * [Feeding America Tampa Bay] (http://www.feedingamericatampabay.org/)
 * [Pinellas County Food Pantries directory] (http://www.needhelppayingbills.com/html/pinellas_county_food_pantries.html)
