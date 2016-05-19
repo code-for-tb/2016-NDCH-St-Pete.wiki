@@ -4,10 +4,24 @@ Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/q
 
 APIs/Data Resources
 
+Code for America 
+
+* [Code for America Source Repositories] (https://github.com/codeforamerica?utf8=%E2%9C%93&query=+only%3Asources+)
+
+2016 National Day of Civic Hacking Challenge Resources
+
 * [US Census Bureau Github page](https://github.com/uscensusbureau) - Just what it says!
 * [Open States API](http://sunlightlabs.github.io/openstates-api/) - Open States provides a JSON API for accessing state legislative information.
+* [Data.gov Available APIs Directory] (http://catalog.data.gov/dataset?q=-aapi+api+OR++res_format%3Aapi#topic=developers_navigation)
+* [REST (REpresentational State Transfer) API (Application Programming Interface)] (http://beta.foreignassistance.gov/developers) - REST (REpresentational State Transfer) API (Application Programming Interface) is a simple stateless architecture that generally runs over HTTP. REST involves reading a designated Web page that contains an XML or JSON file. The XML or JSON file describes and includes the desired content. To take advantage of the foreign assistance data available on the site, the API allows for the drilling and slicing of data by type, format, country, sector, agency, and fiscal year in multiple ways while serving as a source of up to date foreign assistance information through integration with software applications.
+
+2016 St. Petersburg NDCH Resources
 * [St. Pete OpenGov](http://www.stpete.org/city_initiatives/opengov/index.php) - City of St. Petersburg interactive reporting tool that allows citizens to explore budget and other financial data online in various graphical formats selected by the user.
 * [Pinellas County Open Data Portal](http://opendata.pinellas-egis.opendata.arcgis.com/) - This site provides access to Pinellas County's publicly available GIS data. Use the search bar at the top or the data category buttons to browse the data collection. Data can be previewed in the map and downloaded as a spreadsheet, shapefile, KML or linked via API.
+* [Tampa Bay Hydrographic Survey Data] (http://catalog.data.gov/dataset/h12016-nos-hydrographic-survey-tampa-bay-florida-2010-12-09)
+
+Florida Data
+
 * [ArcGIS Open Data portal] (http://www25.swfwmd.state.fl.us/arcgiswmis/rest/services/OpenData)
 * [Florida Public Datasets -Civic Dashboards] (http://catalog.opendata.city/organization/florida) -includes datasets for People, Safety, Education, Housing and Economic Indicators
 * [ArcGIS Open Data Portal] (http://opendata.arcgis.com/) - searchable database of open data across multiple categories and communities; dependent on communities sharing data, but possible data gems may be uncovered
@@ -15,9 +29,9 @@ APIs/Data Resources
 * [CSV Universal Data Exchange for Geospatial Data (CUDE)] (http://www.opengeocode.org/cude1.2/) - This open big data project includes datasets for HUD, NOAA, U.S.Education, U.S. Census and more
 * [Open Data Network - Florida] (http://www.opendatanetwork.com/region/0400000US12/Florida/population/population/2013?) - Data on Population, Education, Jobs, Economy, Health
 * [Florida Open Government] (http://floridaopengov.org/) - payroll and vending data
-* [REST (REpresentational State Transfer) API (Application Programming Interface)] (http://beta.foreignassistance.gov/developers) - REST (REpresentational State Transfer) API (Application Programming Interface) is a simple stateless architecture that generally runs over HTTP. REST involves reading a designated Web page that contains an XML or JSON file. The XML or JSON file describes and includes the desired content. To take advantage of the foreign assistance data available on the site, the API allows for the drilling and slicing of data by type, format, country, sector, agency, and fiscal year in multiple ways while serving as a source of up to date foreign assistance information through integration with software applications.
 
 How Tos
+
 * [How to Map with UMap Video Recording] (https://youtu.be/l7BLwz9ioGA)
 * [How to Make a Map] (https://docs.google.com/document/d/1hcxLZowxaXpE8FFcrflB8NEeB2XPKDwATdOR0k7QIn8/edit#heading=h.pnzzvfuurl6j) - instructions for using UMap Open Street Maps tool
 
@@ -29,3 +43,8 @@ Useful Websites
 * [Food Pantries Directory] (http://www.foodpantries.org/ci/fl-st_petersburg)
 * [Suntopia] (http://www.suntopia.org/) - Extensive directories of social service programs for individuals and families in need, searchable by zip code & providing the option for families in need to create their own pages with support requests
 * [St. Petersburg Free Clinic] (http://stpetersburgfreeclinic.org/projects/food-bank/ ) - Food Bank and other resources information
+
+Interesting Websites (and Potentially Useful)
+
+*[US Open Data Usage] (https://us-open-data.silk.co/) - Interactive Database on U.S. Companies' Usage of Open Government Data
+* [How to use APIs from Twitter, Google & Facebook to find data, ideas] (http://www.poynter.org/2011/how-to-use-apis-from-google-facebook-twitter-to-find-data-ideas/141786/) - Just what it says, with links to Twitter, FB and other social media APIs
