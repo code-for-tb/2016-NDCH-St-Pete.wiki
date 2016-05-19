@@ -57,6 +57,7 @@ Here’s the general schedule:
 
 St. Pete's National Day of Civic Hacking is made possible by the generous support of these fine organizations:
 * St. Petersburg Greenhouse
+* Malwarebytes
 * The Iron Yard Tampa  Bay
 * Eureka! Factory
 
