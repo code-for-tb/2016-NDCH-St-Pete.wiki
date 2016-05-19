@@ -36,14 +36,19 @@ Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/q
 
 #Federal Data
 
+* [USA.gov for Developers] (https://www.usa.gov/developer) - Software developers and researchers can use these APIs and data feeds to help people find useful government information.
 * [Healthcare.gov- Marketplace] (https://github.com/STRML/Healthcare.gov-Marketplace) - an unofficial bug tracker and pull request target for fixes to healthcare.gov/marketplace - This repository attempts to be a working fork of the marketplace. You should be able to run this on a local web server and access healthcare.gov in the same way.
 * [Centers for Medicare and Medicaid Services on GitHub] (https://github.com/CMSgov)
 * [Small Business Administration Datasets] (https://www.sba.gov/about-sba/sba-performance/open-government/digital-sba/open-data/open-data-sources) - list of all SBA data sets that have been made available to the public to date. "In support of the Open Data initiative, SBA will continue to release more data sets on an ongoing basis. These data sets are also available from www.sba.gov/data.json and on the OpenData.gov site at http://catalog.data.gov/dataset?q=SBA."
+* [Data.gov Source Code and Issue Tracker] (https://github.com/GSA/data.gov)
+* [US General Services Administration on GitHub] (U.S. General Services Administration )
+* [US Government APIs] (https://theunitedstates.io/APIs/)
 
 #How Tos
 
 * [How to Map with UMap Video Recording] (https://youtu.be/l7BLwz9ioGA)
 * [How to Make a Map] (https://docs.google.com/document/d/1hcxLZowxaXpE8FFcrflB8NEeB2XPKDwATdOR0k7QIn8/edit#heading=h.pnzzvfuurl6j) - instructions for using UMap Open Street Maps tool
+* [Introduction to APIs in Government] (http://18f.github.io/API-All-the-X/pages/introduction_to_APIs_in_government) -The /Developer Program, a service of GSA's 18F team, seeks to provide comprehensive support for any federal agency engaged in the production or use of APIs. 
 
 #Useful Websites
 
