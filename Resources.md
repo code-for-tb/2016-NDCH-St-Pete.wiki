@@ -15,6 +15,7 @@ APIs/Data Resources
 * [CSV Universal Data Exchange for Geospatial Data (CUDE)] (http://www.opengeocode.org/cude1.2/) - This open big data project includes datasets for HUD, NOAA, U.S.Education, U.S. Census and more
 * [Open Data Network - Florida] (http://www.opendatanetwork.com/region/0400000US12/Florida/population/population/2013?) - Data on Population, Education, Jobs, Economy, Health
 * [Florida Open Government] (http://floridaopengov.org/) - payroll and vending data
+* [REST (REpresentational State Transfer) API (Application Programming Interface)] (http://beta.foreignassistance.gov/developers) - REST (REpresentational State Transfer) API (Application Programming Interface) is a simple stateless architecture that generally runs over HTTP. REST involves reading a designated Web page that contains an XML or JSON file. The XML or JSON file describes and includes the desired content. To take advantage of the foreign assistance data available on the site, the API allows for the drilling and slicing of data by type, format, country, sector, agency, and fiscal year in multiple ways while serving as a source of up to date foreign assistance information through integration with software applications.
 
 How Tos
 * [How to Map with UMap Video Recording] (https://youtu.be/l7BLwz9ioGA)
