@@ -2,9 +2,9 @@ Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/q
 
 [Sign up today] (https://www.eventbrite.com/e/st-pete-national-day-of-civic-hacking-tickets-24695758679) to help Hack for Change  in St. Petersburg!  Thanks!
 
-APIs/Data Resources
+##APIs/Data Resources
 
-Code for America 
+#Code for America 
 
 * [Code for America Source Repositories] (https://github.com/codeforamerica?utf8=%E2%9C%93&query=+only%3Asources+)
 
