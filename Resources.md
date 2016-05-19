@@ -48,3 +48,5 @@ Interesting Websites (and Potentially Useful)
 
 * [US Open Data Usage] (https://us-open-data.silk.co/) - Interactive Database on U.S. Companies' Usage of Open Government Data
 * [How to use APIs from Twitter, Google & Facebook to find data, ideas] (http://www.poynter.org/2011/how-to-use-apis-from-google-facebook-twitter-to-find-data-ideas/141786/) - Just what it says, with links to Twitter, FB and other social media APIs
+* [Museum APIs] (http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
+
