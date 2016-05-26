@@ -69,6 +69,8 @@ Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/q
 * [Museum APIs] (http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
 * [Programmable Web API Directory] (http://www.programmableweb.com/apis/directory) -Browse the world's largest API repository
 * [Dataportals.org] (http://dataportals.org/) - A Comprehensive List of Open Data Portals from Around the World
+* [Open Data Network] (http://www.opendatanetwork.com/) - The Open Data Network connects publishers of high-value data to the businesses, developers, and analysts that use, reuse, and enrich data. The members of the network work together to share best practices, adopt standards, and advocate for open data broadly.
+* [Socrata Open Source Community] (https://www.socrata.com/open-source/) - 
 
 ##Good Reads
 
