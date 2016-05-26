@@ -61,6 +61,7 @@ Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/q
 * [St. Petersburg Free Clinic] (http://stpetersburgfreeclinic.org/projects/food-bank/ ) - Food Bank and other resources information
 * [Healthcare.gov for Developers] (https://www.healthcare.gov/developers/)
 * [GovTrack for Developers] (https://www.govtrack.us/developers) - "Part of GovTrack’s core mission is to make legislative data freely available so that others can build new tools to promote civic education and engagement. GovTrack applies the principles of open data to legislative transparency. We screen scrape a variety of official government websites each day and make the resulting normalized database of legislative information available for free for reuse — in bulk (since 2005) and with an API (since 2012). Our database is the foundation for dozens of other open government websites."
+* [Open Data Network] (http://www.opendatanetwork.com/) - The Open Data Network connects publishers of high-value data to the businesses, developers, and analysts that use, reuse, and enrich data. The members of the network work together to share best practices, adopt standards, and advocate for open data broadly.
 
 ##Interesting Websites (and Potentially Useful)
 
@@ -69,8 +70,8 @@ Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/q
 * [Museum APIs] (http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
 * [Programmable Web API Directory] (http://www.programmableweb.com/apis/directory) -Browse the world's largest API repository
 * [Dataportals.org] (http://dataportals.org/) - A Comprehensive List of Open Data Portals from Around the World
-* [Open Data Network] (http://www.opendatanetwork.com/) - The Open Data Network connects publishers of high-value data to the businesses, developers, and analysts that use, reuse, and enrich data. The members of the network work together to share best practices, adopt standards, and advocate for open data broadly.
-* [Socrata Open Source Community] (https://www.socrata.com/open-source/) - 
+* [Socrata Open Source Community] (https://www.socrata.com/open-source/) 
+
 
 ##Good Reads
 
