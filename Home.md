@@ -39,7 +39,7 @@ This project  aims for the creation of an application designed for health care p
 _**Economic Landscape App**_
 The challenge here is to create an application that allows users to search by zip code on different areas to help determine current social and economic indicators of community health  based on sales tax, crime data, business classification, community health issues or trends, and educational outcomes, which can also function as a predictive technology to determine how improvements in one or more of these classifications may effect the economic landscape of the area.
 
-And a number of Code for America challenges including improving the efficiency of  Applying for Food Stamps , Applying for Affordable Housing,   Applying for a Business License,  and Data Visualization for Obama Administration Promise Zones
+And a number of [Code for America national challenges] (https://www.codeforamerica.org/events/national-day-2016) including improving the efficiency of  Applying for Food Stamps , Applying for Affordable Housing,   Applying for a Business License,  and Data Visualization for Obama Administration Promise Zones
 
 ### How will the day be structured?
 
