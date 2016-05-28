@@ -13,7 +13,8 @@ Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/q
 * [US Census Bureau Github page](https://github.com/uscensusbureau) - Just what it says!
 * [Open States API](http://sunlightlabs.github.io/openstates-api/) - Open States provides a JSON API for accessing state legislative information.
 * [Data.gov Available APIs Directory] (http://catalog.data.gov/dataset?q=-aapi+api+OR++res_format%3Aapi#topic=developers_navigation)
-* [REST (REpresentational State Transfer) API (Application Programming Interface)] (http://beta.foreignassistance.gov/developers) - REST (REpresentational State Transfer) API (Application Programming Interface) is a simple stateless architecture that generally runs over HTTP. REST involves reading a designated Web page that contains an XML or JSON file. The XML or JSON file describes and includes the desired content. To take advantage of the foreign assistance data available on the site, the API allows for the drilling and slicing of data by type, format, country, sector, agency, and fiscal year in multiple ways while serving as a source of up to date foreign assistance information through integration with software applications.
+* [Open Skills API] (https://swaggerhub.com/api/matthewgee/openskills/1.0.0) - For the Open Skills project which is working to make public the skills necessary for every job in America—to map the DNA or genome of the U.S. labor market, with the intent of providing high-value information to improve education programs, reduce the skills gap, improve matching efficiency in local labor markets, and promote entrepreneurship. 
+* [REST (REpresentational State Transfer) API (Application Programming Interface)] (http://beta.foreignassistance.gov/developers) - For Foreign Assistance project - REST (REpresentational State Transfer) API (Application Programming Interface) is a simple stateless architecture that generally runs over HTTP. REST involves reading a designated Web page that contains an XML or JSON file. The XML or JSON file describes and includes the desired content. To take advantage of the foreign assistance data available on the site, the API allows for the drilling and slicing of data by type, format, country, sector, agency, and fiscal year in multiple ways while serving as a source of up to date foreign assistance information through integration with software applications.
 * [Socrata Open Data API] (https://dev.socrata.com/) -The Socrata Open Data API allows you to programatically access a wealth of open data resources from governments, non-profits, and NGOs around the world. Click the link below and try a live example right now.
 
 ##2016 St. Petersburg NDCH Resources
@@ -60,8 +61,11 @@ Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/q
 * [Suntopia] (http://www.suntopia.org/) - Extensive directories of social service programs for individuals and families in need, searchable by zip code & providing the option for families in need to create their own pages with support requests
 * [St. Petersburg Free Clinic] (http://stpetersburgfreeclinic.org/projects/food-bank/ ) - Food Bank and other resources information
 * [Healthcare.gov for Developers] (https://www.healthcare.gov/developers/)
+* [Community Commons Maps/Data] (http://www.communitycommons.org/maps-data/) - Community Commons is a place where data, tools, and stories come together to inspire change and improve communities. We provide public access to thousands of meaningful data layers that allow mapping and reporting capabilities so you can thoroughly explore community health.
 * [GovTrack for Developers] (https://www.govtrack.us/developers) - "Part of GovTrack’s core mission is to make legislative data freely available so that others can build new tools to promote civic education and engagement. GovTrack applies the principles of open data to legislative transparency. We screen scrape a variety of official government websites each day and make the resulting normalized database of legislative information available for free for reuse — in bulk (since 2005) and with an API (since 2012). Our database is the foundation for dozens of other open government websites."
 * [Open Data Network] (http://www.opendatanetwork.com/) - The Open Data Network connects publishers of high-value data to the businesses, developers, and analysts that use, reuse, and enrich data. The members of the network work together to share best practices, adopt standards, and advocate for open data broadly.
+* [The Opportunity Project] (http://opportunity.census.gov/) - The Opportunity Project expands access to opportunity for all Americans by putting data and digital tools in the hands of families, communities, and local leaders, to help them navigate information about the resources they need to thrive.
+* [Workforce Data Initiative] (http://www.dataatwork.org/) - The Workforce Data Initiative is a partnership between the White House, the University of Chicago, and public and private partners to enable interoperability, facilitate an open taxonomy, and create easy access points for open data underlying jobs, skills, training, and wages.
 
 ##Interesting Websites (and Potentially Useful)
 
@@ -71,6 +75,7 @@ Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/q
 * [Programmable Web API Directory] (http://www.programmableweb.com/apis/directory) -Browse the world's largest API repository
 * [Dataportals.org] (http://dataportals.org/) - A Comprehensive List of Open Data Portals from Around the World
 * [Socrata Open Source Community] (https://www.socrata.com/open-source/) 
+* [NASA World Wind] (https://github.com/nasa/World-Wind-Java) World Wind, an open source 3D interactive world viewer, was created by NASA's Learning Technologies project, and released in mid-2004. It is now developed by NASA staff and open source community developers. http://worldwind.arc.nasa.gov/java/
 
 
 ##Good Reads
