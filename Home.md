@@ -53,6 +53,22 @@ Here’s the general schedule:
 * 6:30pm – Team Projects Showcase!
 * 7:30pm -  Awards, light foods and celebration!
 
+###Rules for the Code
+* Be open source and collaborative (using tools like GitHub, Hackpad, Trello, and others to share your work)
+* Have a clear problem defined
+* Have articulated and tangible goals that can be met by a team of 4-10 people 
+* Use varied skills and expertise levels
+* Be scalable and flexible to fit the team you can recruit to your project
+
+###Presentations
+Teams will present their projects starting at 6:30 pm.  Each team gets 10 minutes to pitch their project to whatever degree they were able to complete it. Teams aren't expected to complete projects, but to show a solid framework for functionality and completion.  Projects will be judged on how well they:
+
+* Serve user needs
+* Show innovative approaches to solving a problem
+* Show relevancy and potential for sustainability 
+* Show  openness and collaboration
+* Identify potential civic and social partners
+
 ### Other useful information
 
 St. Pete's National Day of Civic Hacking is made possible by the generous support of these fine organizations:
