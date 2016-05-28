@@ -48,7 +48,7 @@ Here’s the general schedule:
 * 8:30am – Intros and Housekeeping – opening words
 * 9am to 6pm – Hacking
 * 12:30pm – Lunch & guest speaker
-* ~ 3pm – Break, light snacks (also availble throughout the day)
+* 3pm – Break, light snacks (also availble throughout the day)
 * 6pm – Prepare presentations
 * 6:30pm – Team Projects Showcase!
 * 7:30pm -  Awards, light foods and celebration!
