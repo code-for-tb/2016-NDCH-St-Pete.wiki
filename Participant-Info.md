@@ -29,19 +29,19 @@ Please familiarize yourself with our Code of Conduct.   Code for Tampa Bay Briga
 
 ####What to Bring on Event Day
 
-•	All your collaborative energy, enthusiasm, & ideas
-•	A laptop
+* All your collaborative energy, enthusiasm, & ideas
+* A laptop
 
 ####What We’re Providing
 
-•	Breakfast & Coffee 
-•	Lunch
-•	Dinner
-•	Snacks & refreshments all day
-•	Free Wifi  
-•	Great company
-•	Shirts (for first 50 registered participants – and that’s everyone receiving this first email update!) & Swag
-•	An opportunity to make a positive impact on your community by creating  some useful tools and improving some local resources 
+* Breakfast & Coffee 
+* Lunch
+* Dinner
+* Snacks & refreshments all day
+* Free Wifi  
+* Great company
+* Shirts (for first 50 registered participants – and that’s everyone receiving this first email update!) & Swag
+* An opportunity to make a positive impact on your community by creating  some useful tools and improving some local resources 
 
 ####St Pete Hack for Change Challenges
 
@@ -52,35 +52,35 @@ National Challenges  can be found at the NDCH website (https://www.codeforameric
 
 ####The Schedule
 
-•	8 am   	    Doors open for coffee, networking  & light breakfast  
-•	8:30 am    Welcome & Overview
-•	8:45 am    Get to Work!
-•	12:30pm  Lunch & guest speaker 
-•	1 pm 	   Keep Working!
-•	3 pm  	   Break, Progress Reports
-•	6 pm 	   Prepare presentations
-•	6:30 pm  Team Projects Showcase!
-•	7:30 pm  Awards, dinner & celebration!
+* 8 am   Doors open for coffee, networking  & light breakfast  
+* 8:30 am    Welcome & Overview
+* 8:45 am    Get to Work!
+* 12:30pm  Lunch & guest speaker 
+* 1 pm 	   Keep Working!
+* 3 pm     Break, Progress Reports
+* 6 pm 	   Prepare presentations
+* 6:30 pm  Team Projects Showcase!
+* 7:30 pm  Awards, dinner & celebration!
 
 ####Presentations
 
 Teams will present their projects starting at 6:30 pm.  Each team gets 10 minutes to pitch their project to whatever degree you’re able to complete it .  Projects will be judged on how well they:
 
-•	Serve user needs
-•	Show innovative approaches to solving a problem
-•	Show relevancy and potential for sustainability 
-•	Show  openness and collaboration
-•	Identify potential civic and social partners
+* Serve user needs
+* Show innovative approaches to solving a problem
+* Show relevancy and potential for sustainability 
+* Show  openness and collaboration
+* Identify potential civic and social partners
 
 Top three projects will be recognized with gifts and showered with appreciation!
 
 ####Other Useful Information
 
-•	Code for Tampa Bay MeetUp: http://www.meetup.com/Code-for-Tampa-Bay-Brigade 
-•	Code for Tampa Bay on Twitter & Facebook:  @CodeForTampaBay  
-•	Event Hashtags: #StPeteNDCH  #HackforChange   
-•	Code for Tampa Bay Contact – Terri Willingham: Terri@WillinghamLLC.com  
-•	Iron Yard Tampa Bay Contact – Amanda Porto: dinhaoporto@gmail.com 
+* Code for Tampa Bay MeetUp: http://www.meetup.com/Code-for-Tampa-Bay-Brigade 
+* Code for Tampa Bay on Twitter & Facebook:  @CodeForTampaBay  
+* Event Hashtags: #StPeteNDCH  #HackforChange   
+* Code for Tampa Bay Contact – Terri Willingham: Terri@WillinghamLLC.com  
+* Iron Yard Tampa Bay Contact – Amanda Porto: dinhaoporto@gmail.com 
 
 Thanks, and see you Saturday June 4, at the Iron Yard!
 
