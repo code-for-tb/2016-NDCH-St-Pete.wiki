@@ -6,6 +6,7 @@
 * Learn more at codefortampabay.org/pages/NDCHStPete
 * Register to attend: http://StPeteHack4Change2016.Eventbrite.com
 * Event Resources: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Resources
+* Participant Info: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Participant-Info
 
 ### What is National Day of Civic Hacking (NDCH)?
 
