@@ -69,7 +69,7 @@ Teams will present their projects starting at 6:30 pm.  Each team gets 10 minute
 * Show  openness and collaboration
 * Identify potential civic and social partners
 
-### Other useful information
+### Thank you to our Sponsors!
 
 St. Pete's National Day of Civic Hacking is made possible by the generous support of these fine organizations:
 * St. Petersburg Greenhouse
