@@ -51,7 +51,8 @@ Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/q
 * [How to Map with UMap Video Recording] (https://youtu.be/l7BLwz9ioGA)
 * [How to Make a Map] (https://docs.google.com/document/d/1hcxLZowxaXpE8FFcrflB8NEeB2XPKDwATdOR0k7QIn8/edit#heading=h.pnzzvfuurl6j) - instructions for using UMap Open Street Maps tool
 * [Introduction to APIs in Government] (http://18f.github.io/API-All-the-X/pages/introduction_to_APIs_in_government) -The /Developer Program, a service of GSA's 18F team, seeks to provide comprehensive support for any federal agency engaged in the production or use of APIs. 
-
+* [Shell Script for Macs] (https://github.com/18F/laptop) - "A shell script which turns your Mac into an awesome web development machine."
+ 
 ##Useful Websites
 
 * [Feeding America Tampa Bay] (http://www.feedingamericatampabay.org/)
@@ -77,9 +78,9 @@ Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/q
 * [Socrata Open Source Community] (https://www.socrata.com/open-source/) 
 * [NASA World Wind] (https://github.com/nasa/World-Wind-Java) World Wind, an open source 3D interactive world viewer, was created by NASA's Learning Technologies project, and released in mid-2004. It is now developed by NASA staff and open source community developers. http://worldwind.arc.nasa.gov/java/
 
-
 ##Good Reads
 
 * [Open Data in Florida] (http://www.dot.state.fl.us/planning/statistics/symposium/2015/p-McIntyre.pdf) - 2014 Report by the Florida Agency on State Technology
 * [State Open Data Policies and Portals] (https://www.datainnovation.org/2014/08/state-open-data-policies-and-portals/) -This report provides a snapshot of states’ efforts to create open data policies and portals and ranks states on their progress. The six top-scoring states are Hawaii, Illinois, Maryland, New York, Oklahoma, and Utah. 
+* [GitHub for Beginners] (http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/)
 
