@@ -45,6 +45,7 @@ Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/q
 * [Data.gov Source Code and Issue Tracker] (https://github.com/GSA/data.gov)
 * [US General Services Administration on GitHub] (U.S. General Services Administration )
 * [US Government APIs] (https://theunitedstates.io/APIs/)
+* [Hall of Justice Datasets] (http://hallofjustice.sunlightfoundation.com/search/?q=White+House+Police+Data+Initiative%2C+) - White House Police Data Initiative
 
 ##How Tos
 
