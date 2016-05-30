@@ -5,7 +5,10 @@
 * The Iron Yard - 260 1st Ave S Suite 300. St. Petersburg, FL
 * Learn more at codefortampabay.org/pages/NDCHStPete
 * Register to attend: http://StPeteHack4Change2016.Eventbrite.com
-* Event Resources: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Resources
+* Data Resources: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Resources
+* Useful Websites: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Useful-Websites
+* How Tos: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/How-Tos 
+* Good Reads: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Good-Reads
 * Participant Info: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Participant-Info
 
 ### What is National Day of Civic Hacking (NDCH)?
