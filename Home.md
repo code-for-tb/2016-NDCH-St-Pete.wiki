@@ -1,11 +1,9 @@
 
 
 * St. Pete National Day of Civic Hacking
-* June 4, 2016 8am to 8pm
-* The Iron Yard - 260 1st Ave S Suite 300. St. Petersburg, FL
-* Learn more at codefortampabay.org/pages/NDCHStPete
-* Register to attend: http://StPeteHack4Change2016.Eventbrite.com
-* Data Resources: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Resources
+* Event Web Page: http://codefortampabay.org/pages/NDCHStPete
+* Event Registration: http://StPeteHack4Change2016.Eventbrite.com
+* Projects Data Resources: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Resources
 * Useful Websites: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Useful-Websites
 * How Tos: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/How-Tos 
 * Good Reads: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Good-Reads
