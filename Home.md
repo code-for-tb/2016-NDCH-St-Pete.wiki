@@ -1,6 +1,7 @@
 
 
-* St. Pete National Day of Civic Hacking
+###Quick Links
+
 * Event Web Page: http://codefortampabay.org/pages/NDCHStPete
 * Event Registration: http://StPeteHack4Change2016.Eventbrite.com
 * Projects Data Resources: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Resources
