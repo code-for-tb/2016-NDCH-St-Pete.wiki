@@ -1,5 +1,8 @@
 _**The message below went out to Eventbrite registered participants on June 3 - Walk-in participants please note: If you're planning to go to our St. Pete NDCH event, and didn't register via Eventbrite, you're still welcome to join us, but be aware we ordered food based on earlier RSVPs - so if you missed that, you might want to bring a bag lunch to be safe. Check participant info here https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Participant-Info & email me at Terri@WillinghamLLC.com if you have questions. Thanks!**_
 
+***
+
+
 Woo Hoo! Tomorrow's the Big Day!
 
 Thank you for choosing to be part of St. Petersburg's first National Day of Civic Hacking event. If you missed our first attendees update that went out a few days ago, you can read it here:
