@@ -24,6 +24,7 @@ Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/q
 * [Tampa Bay Hydrographic Survey Data] (http://catalog.data.gov/dataset/h12016-nos-hydrographic-survey-tampa-bay-florida-2010-12-09)
 * [Neighborhood Boundaries and Names in St. Petersburg] (https://github.com/colemanm/neighborhoods)
 
+
 ##Florida Data
 
 * [ArcGIS Open Data portal] (http://www25.swfwmd.state.fl.us/arcgiswmis/rest/services/OpenData)
@@ -46,3 +47,6 @@ Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/q
 * [US General Services Administration on GitHub] (U.S. General Services Administration )
 * [US Government APIs] (https://theunitedstates.io/APIs/)
 * [Hall of Justice Datasets] (http://hallofjustice.sunlightfoundation.com/search/?q=White+House+Police+Data+Initiative%2C+) - White House Police Data Initiative
+* [U.S. Department Veterans Affairs Open Data Portal] (http://www.va.gov/data/)
+* [National Survey of Homeless Assistance Providers and Clients - U.S. Census Bureau] (https://www.census.gov/prod/www/nshapc/NSHAPC4a.html)
+* [HUD Datasets] (http://data.hud.gov/data_sets.html) - HUD’s Enterprise Data Listing in JSON machine readable format.
