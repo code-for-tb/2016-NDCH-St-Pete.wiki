@@ -1,4 +1,4 @@
-A Message from Code for Tampa Bay Brigade & The Iron Yard: 
+_**This message went out to Eventbrite registered participants June 3: **_
 
 Woo Hoo! Tomorrow's the Big Day!
 
