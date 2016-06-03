@@ -1,4 +1,4 @@
-_** This message went out to Eventbrite registered participants June 3**_: 
+_**The message went out to Eventbrite registered participants June 3 - Walk-in participants please note: If you're planning to go to our St. Pete NDCH event, and didn't get to register via Eventbrite, you're still welcome to join us, but be aware we ordered food based on earlier RSVPs - so if you missed that, you might want to bring a bag lunch to be safe. Check participant info here https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Participant-Info & email me at Terri@WillinghamLLC.com if you have questions. Thanks!**_
 
 Woo Hoo! Tomorrow's the Big Day!
 
