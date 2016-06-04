@@ -13,6 +13,7 @@
 * [Open Data Network] (http://www.opendatanetwork.com/) - The Open Data Network connects publishers of high-value data to the businesses, developers, and analysts that use, reuse, and enrich data. The members of the network work together to share best practices, adopt standards, and advocate for open data broadly.
 * [The Opportunity Project] (http://opportunity.census.gov/) - The Opportunity Project expands access to opportunity for all Americans by putting data and digital tools in the hands of families, communities, and local leaders, to help them navigate information about the resources they need to thrive.
 * [Workforce Data Initiative] (http://www.dataatwork.org/) - The Workforce Data Initiative is a partnership between the White House, the University of Chicago, and public and private partners to enable interoperability, facilitate an open taxonomy, and create easy access points for open data underlying jobs, skills, training, and wages.
+* [U.S. Patent & Trademark Office Open Data & Mobility platform] (http://www.uspto.gov/learning-and-resources/open-data-and-mobility) - the USPTO’s Open Data and Mobility Program is using a new platform to enable the public to discover and explore our wealth of internal data. This includes our Developer Hub, which provides vast data sets and interactive visualizations, as well as our community platform for sharing and discussing data.
 
 ##Interesting Websites (and Potentially Useful)
 
