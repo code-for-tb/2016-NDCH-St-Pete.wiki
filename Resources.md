@@ -50,3 +50,4 @@ Have resources to add? Share them via our [Resource Form] (http://goo.gl/forms/q
 * [U.S. Department Veterans Affairs Open Data Portal] (http://www.va.gov/data/)
 * [National Survey of Homeless Assistance Providers and Clients - U.S. Census Bureau] (https://www.census.gov/prod/www/nshapc/NSHAPC4a.html)
 * [HUD Datasets] (http://data.hud.gov/data_sets.html) - HUD’s Enterprise Data Listing in JSON machine readable format.
+* [United States Patent & Trademark Office Open Data Portal] (https://developer.uspto.gov/)
