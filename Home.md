@@ -9,6 +9,7 @@
 * How Tos: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/How-Tos 
 * Good Reads: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Good-Reads
 * Participant Info: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Participant-Info
+* Post Event Note: https://github.com/code-for-tb/2016-NDCH-St-Pete/wiki/Post-Event-Note 
 
 ### What is National Day of Civic Hacking (NDCH)?
 
